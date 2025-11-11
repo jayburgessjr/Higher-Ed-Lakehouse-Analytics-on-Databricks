@@ -1,0 +1,3 @@
+applicant_id,term,program,application_date,admit_decision,enroll_decision
+A1,2025FA,CS,2025-01-10,Admit,Enroll
+A2,2025FA,BUS,2025-01-12,Admit,No Enroll

@@ -1,0 +1,4 @@
+-- Gold tables:
+-- - student_outcomes (retention, completion)
+-- - equity_gaps (pell vs non-pell etc.)
+-- - dfw_rates

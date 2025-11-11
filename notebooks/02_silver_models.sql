@@ -1,0 +1,5 @@
+-- Silver models:
+-- - stg_applicants
+-- - stg_enrollment
+-- - stg_grades
+-- - stg_financial_aid
